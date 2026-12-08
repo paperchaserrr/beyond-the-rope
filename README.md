@@ -1,27 +1,27 @@
-# Beyond the Rope — Avalanche Safety & Mitigation
+# Beyond the Rope — Avalanche Mitigation & Safety
 
-A responsive, single-page student project website about ski-area avalanche mitigation and general avalanche safety.
+A responsive, image-forward, single-page educational website designed for a class presentation.
 
 ## Files
-- `index.html` — page content and structure
-- `style.css` — colors, layout, typography, and responsive styling
-- `script.js` — mobile navigation menu
+- `index.html` — website structure and project content
+- `style.css` — visual design, responsive layouts, and typography
+- `script.js` — mobile navigation behavior
 
-## Preview locally
-Open `index.html` in a web browser.
+## Preview
+Open `index.html` in a modern web browser. The website uses Google Fonts and remote Unsplash photographs, so an internet connection is needed for the full visual experience.
 
 ## Publish with GitHub Pages
-1. Upload all four project files to the root of a GitHub repository.
+1. Upload the three website files to the root of a GitHub repository.
 2. Open **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select the `main` branch and `/ (root)`, then save.
 
-## Update an existing GitHub repository
-Upload the revised `index.html`, `style.css`, and `README.md` files and choose to replace the existing versions. `script.js` is also included; replace it too if GitHub shows it as changed.
+## Sources
+The case-study material preserves the topics and source links in the supplied project:
+- The Colorado Sun — https://coloradosun.com/2019/03/08/how-telluride-battles-avalanches/
+- Deems et al., *Cold Regions Science and Technology* — https://www.sciencedirect.com/science/article/abs/pii/S0165232X15001883
+- Rocky Mountain PBS — https://www.rmpbs.org/news/science-environment/bootpackers-aspen-avalanche
 
-## Sources and accuracy
-The Telluride section is based on Jason Blevins' Colorado Sun reporting: https://coloradosun.com/2019/03/08/how-telluride-battles-avalanches/
-The LiDAR section is based on Deems et al., *Cold Regions Science and Technology* (2015): https://www.sciencedirect.com/science/article/abs/pii/S0165232X15001883
-The Aspen bootpackers section is based on Rocky Mountain PBS reporting: https://www.rmpbs.org/news/science-environment/bootpackers-aspen-avalanche
+The original project also lists research on ski-resort injury rates, inbounds avalanche fatalities, the National Ski Areas Association fact sheet, and inbounds versus backcountry risk. Complete bibliographic details should be added if required by the assignment.
 
-The site is an educational overview, not operational avalanche guidance. The page uses Google Fonts and Unsplash background images, so those visual assets require an internet connection.
+This is an educational overview, not operational avalanche guidance. Avalanche-control work is performed by trained professionals under site-specific procedures.
